@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-24",
+  "as_of": "2026-11-30",
   "phone": "573-465-1264",
   "products": [
     {
@@ -133,7 +133,7 @@
       "price": "$340",
       "price_unit": "a bundle",
       "price_number": "340",
-      "count": 11,
+      "count": 10,
       "count_unit": "bundles",
       "status": "in_stock",
       "hide": false
@@ -163,7 +163,7 @@
       "price": "$300",
       "price_unit": "a bundle",
       "price_number": "300",
-      "count": 25,
+      "count": 24,
       "count_unit": "bundles",
       "status": "in_stock",
       "hide": false
