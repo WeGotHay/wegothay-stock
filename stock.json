@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-05",
   "phone": "573-465-1264",
   "products": [
     {
@@ -12,7 +12,7 @@
       "price": "$210",
       "price_unit": "a bale",
       "price_number": "210",
-      "count": 40,
+      "count": 38,
       "count_unit": "bales",
       "status": "in_stock",
       "hide": false
@@ -42,7 +42,7 @@
       "price": "$130",
       "price_unit": "a bale",
       "price_number": "130",
-      "count": 62,
+      "count": 56,
       "count_unit": "bales",
       "status": "in_stock",
       "hide": false
@@ -72,7 +72,7 @@
       "price": "$190",
       "price_unit": "a bale",
       "price_number": "190",
-      "count": 73,
+      "count": 70,
       "count_unit": "bales",
       "status": "in_stock",
       "hide": false
@@ -87,7 +87,7 @@
       "price": "$90",
       "price_unit": "a bale",
       "price_number": "90",
-      "count": 65,
+      "count": 64,
       "count_unit": "bales",
       "status": "in_stock",
       "hide": false
@@ -102,7 +102,7 @@
       "price": "$420",
       "price_unit": "a bundle",
       "price_number": "420",
-      "count": 10,
+      "count": 7,
       "count_unit": "bundles",
       "status": "in_stock",
       "hide": false
@@ -133,7 +133,7 @@
       "price": "$340",
       "price_unit": "a bundle",
       "price_number": "340",
-      "count": 10,
+      "count": 5,
       "count_unit": "bundles",
       "status": "in_stock",
       "hide": false
@@ -163,7 +163,7 @@
       "price": "$300",
       "price_unit": "a bundle",
       "price_number": "300",
-      "count": 24,
+      "count": 23,
       "count_unit": "bundles",
       "status": "in_stock",
       "hide": false
