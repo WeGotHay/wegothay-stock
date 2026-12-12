@@ -30,7 +30,7 @@
       "count": 0,
       "count_unit": "bales",
       "status": "sold_out",
-      "hide": false
+      "hide": true
     },
     {
       "id": "ks-brome-3x3x8",
@@ -54,9 +54,9 @@
       "bale": "3x3",
       "bale_note": "",
       "weight": "",
-      "price": "Call for price",
-      "price_unit": "",
-      "price_number": "",
+      "price": "$100",
+      "price_unit": "a bale",
+      "price_number": "100",
       "count": 14,
       "count_unit": "bales",
       "status": "in_stock",
