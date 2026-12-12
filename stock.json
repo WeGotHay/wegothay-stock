@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "phone": "573-465-1264",
   "products": [
     {
@@ -12,7 +12,7 @@
       "price": "$210",
       "price_unit": "a bale",
       "price_number": "210",
-      "count": 27,
+      "count": 11,
       "count_unit": "bales",
       "status": "in_stock",
       "hide": false
@@ -42,7 +42,7 @@
       "price": "$130",
       "price_unit": "a bale",
       "price_number": "130",
-      "count": 56,
+      "count": 21,
       "count_unit": "bales",
       "status": "in_stock",
       "hide": false
@@ -57,10 +57,10 @@
       "price": "Call for price",
       "price_unit": "",
       "price_number": "",
-      "count": null,
+      "count": 14,
       "count_unit": "bales",
-      "status": "call",
-      "hide": true
+      "status": "in_stock",
+      "hide": false
     },
     {
       "id": "mn-alf-orchard-3x3x8",
@@ -72,7 +72,7 @@
       "price": "$190",
       "price_unit": "a bale",
       "price_number": "190",
-      "count": 66,
+      "count": 51,
       "count_unit": "bales",
       "status": "in_stock",
       "hide": false
@@ -102,7 +102,7 @@
       "price": "$420",
       "price_unit": "a bundle",
       "price_number": "420",
-      "count": 6,
+      "count": 2,
       "count_unit": "bundles",
       "status": "in_stock",
       "hide": false
@@ -133,7 +133,7 @@
       "price": "$340",
       "price_unit": "a bundle",
       "price_number": "340",
-      "count": 5,
+      "count": 3,
       "count_unit": "bundles",
       "status": "in_stock",
       "hide": false
