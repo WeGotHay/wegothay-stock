@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-21",
   "phone": "573-465-1264",
   "products": [
     {
@@ -12,7 +12,22 @@
       "price": "$210",
       "price_unit": "a bale",
       "price_number": "210",
-      "count": 7,
+      "count": 0,
+      "count_unit": "bales",
+      "status": "sold_out",
+      "hide": false
+    },
+    {
+      "id": "ia-alfalfa-3x3",
+      "name": "Iowa Alfalfa",
+      "note": "Good heavy bales",
+      "bale": "3x3",
+      "bale_note": "",
+      "weight": "",
+      "price": "$180",
+      "price_unit": "a bale",
+      "price_number": "180",
+      "count": 48,
       "count_unit": "bales",
       "status": "in_stock",
       "hide": false
@@ -102,7 +117,7 @@
       "price": "$420",
       "price_unit": "a bundle",
       "price_number": "420",
-      "count": 38,
+      "count": 37,
       "count_unit": "bundles",
       "status": "in_stock",
       "hide": false
