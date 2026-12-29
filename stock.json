@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-28",
   "phone": "573-465-1264",
   "products": [
     {
@@ -87,7 +87,7 @@
       "price": "$205",
       "price_unit": "a bale",
       "price_number": "205",
-      "count": 45,
+      "count": 42,
       "count_unit": "bales",
       "status": "in_stock",
       "hide": false
@@ -102,7 +102,7 @@
       "price": "$90",
       "price_unit": "a bale",
       "price_number": "90",
-      "count": 62,
+      "count": 61,
       "count_unit": "bales",
       "status": "in_stock",
       "hide": false
