@@ -57,9 +57,9 @@
       "price": "$130",
       "price_unit": "a bale",
       "price_number": "130",
-      "count": 14,
+      "count": 0,
       "count_unit": "bales",
-      "status": "in_stock",
+      "status": "sold_out",
       "hide": false
     },
     {
