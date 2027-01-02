@@ -27,7 +27,7 @@
       "price": "$190",
       "price_unit": "a bale",
       "price_number": "190",
-      "count": 82,
+      "count": 79,
       "count_unit": "bales",
       "status": "in_stock",
       "hide": false
@@ -117,7 +117,7 @@
       "price": "$420",
       "price_unit": "a bundle",
       "price_number": "420",
-      "count": 27,
+      "count": 25,
       "count_unit": "bundles",
       "status": "in_stock",
       "hide": false
@@ -177,7 +177,7 @@
       "price": "$300",
       "price_unit": "a bundle",
       "price_number": "300",
-      "count": 20,
+      "count": 19,
       "count_unit": "bundles",
       "status": "in_stock",
       "hide": false
